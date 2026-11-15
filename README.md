@@ -69,6 +69,10 @@ Dans `agent-relances/.env`, vider `TODAY` pour travailler à la date du jour. La
 - Connecteurs Gmail et IMAP à la place du dossier de fichiers `.eml`.
 - Mesure sur de vraies données anonymisées ; option de modèle local pour les données sensibles.
 
+## Autre projet
+
+**[Mes pays](https://github.com/micouaidan55/carte-voyages)** : une application web pour iPhone, en ligne, où l'on coche ses pays sur un globe et où Claude prépare le voyage (Haiku cherche les adresses les mieux notées sur le web, Sonnet compose : 6 centimes par itinéraire). [Essayer sur iPhone](https://micouaidan55.github.io/carte-voyages/).
+
 ## Auteur
 
 Michael Aidan, en reconversion vers un poste d'AI Product Manager. Master Informatique (Sorbonne Université, parcours agents), plus de cinq ans de gestion de centres de santé. Projets conçus, priorisés et évalués par moi, développés avec Claude Code.
