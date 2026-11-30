@@ -64,6 +64,10 @@ AGENT_RELANCES_INBOX=../agent-emails/inbox
 
 Dans `agent-relances/.env`, vider `TODAY` pour travailler à la date du jour. Lancer chaque application depuis son dossier avec `uv sync` puis `uv run streamlit run app/main.py --server.port <port>` (par exemple 8501, 8502 et 8503). Une facture reçue par email et validée apparaît alors dans le journal de l'agent de factures ; une facture émise impayée apparaît dans les relances du jour.
 
+## Les utiliser dans Claude Desktop
+
+**[serveur-mcp-pme](https://github.com/micouaidan55/serveur-mcp-pme)** branche les trois agents, plus l'[assistant RH](https://github.com/micouaidan55/assistant-rh-pme), comme outils MCP dans Claude Desktop. Le patron écrit « Fais le point sur ma matinée » : Claude trie la boîte, vérifie les factures jointes, pose les questions de droit du travail à l'assistant RH, prépare les relances, lit les réponses des clients et résume ce qui attend une validation. Une matinée complète prend 54 s et coûte 0,13 $ d'agents ; l'orchestration réussit dans 100 % des scènes rejouées.
+
 ## Feuille de route
 
 - Connecteurs Gmail et IMAP à la place du dossier de fichiers `.eml`.
