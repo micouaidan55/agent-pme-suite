@@ -68,6 +68,10 @@ Dans `agent-relances/.env`, vider `TODAY` pour travailler à la date du jour. La
 
 **[serveur-mcp-pme](https://github.com/micouaidan55/serveur-mcp-pme)** branche les trois agents, plus l'[assistant RH](https://github.com/micouaidan55/assistant-rh-pme), comme outils MCP dans Claude Desktop. Le patron écrit « Fais le point sur ma matinée » : Claude trie la boîte, vérifie les factures jointes, pose les questions de droit du travail à l'assistant RH, prépare les relances, lit les réponses des clients et résume ce qui attend une validation. Une matinée complète prend 54 s et coûte 0,13 $ d'agents ; l'orchestration réussit dans 100 % des scènes rejouées.
 
+## Les brancher sur Salesforce
+
+**[agent-salesforce](https://github.com/micouaidan55/agent-salesforce)** écrit le travail des trois agents dans une vraie organisation Salesforce. Les clients deviennent des comptes, les factures et les relances des objets sur mesure, les emails des demandes, des prospects ou des opportunités. La fiche d'un client réunit ainsi ses factures, sa relance à valider et sa demande. Une matinée complète crée 68 fiches, sans doublon quand on la rejoue, en 3 minutes environ, pour 0,15 $.
+
 ## Feuille de route
 
 - Connecteurs Gmail et IMAP à la place du dossier de fichiers `.eml`.
